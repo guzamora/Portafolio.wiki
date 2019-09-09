@@ -63,3 +63,24 @@ Modificadores de nivel de acceso:
  -protected: Brinda acceso y visibilidad a los elementos dentro de un paquete, clase o subclase, pero no a objetos externos.
  -Sin modificar: Cuando no se indica, concede accseso y visibilidad a todos los elementos.
  -private: otorga acceso y visibilidad a los elementos de una misma clase.
+### Arrays - Arreglos
+ - Son grupos de variables realcionadas que comparten el mismo tipo y nombre. Es posible almacenar cualquier tipo de datos en Java.
+ -Pueden tener una o varias dimensiones. A un arreglo de un a dimensión se le llama vector y al de más de una dimensión se le llama matriz.
+ -Para acceder a la información se hace mediante un índice numérico n, en donde el rango de valores va de 0 a n-1.
+Clase vector:
+ -La clase vector implementa un arreglo de objetos y permite que la máquina virtual de Java administre el tamaño del mismo
+ -Una instancia de la clase vector puede almacenar cualquier tipo de objeto Java válido.
+Operaciones con la clase vector:
+ -Añadir elementos a un objeto.
+ -Determinar el tamaño.
+ -Remover elementos.
+ -Acceso a los elementos.
+Manejo de eventos:
+ -Cada vez que un usuario ingresa un carácter, hace click con el ratón o pusa una tecla, ocurre un evento.
+ -Los objetos que generan eventos deben ser registrados con el método o adaptador(adapter) que los manejarán.
+ -Un objeto puede suscribirse a múltiples manejadores de eventos.
+ -Varios objetos se pueden suscribir al mismo manejador de eventos.
+Manejo de excepciones:
+ -Consiste en el manejo de situaciones en las cuales se puede producir un error durante la ejecución de una aplicación.
+ -El objetivo es preveer los posibles errores que se pueden producir y como hacer que el impacto que estos generen sean mínimos.
+ -Se pueden utilizar la excepciones del ambiente de programación o se pueden crear excepciones personalizadas.
