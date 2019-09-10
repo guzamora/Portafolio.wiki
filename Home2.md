@@ -1,0 +1,30 @@
+# Patrones de diseño:
+ -¿Qué es un patrón?
+   -Son diseños que se repiten muchas veces.
+   -Los diseñadores expertos reutilizan las soluciones pasadas para resolver problemas.
+   -Puede ser considerado como una buena práctica.
+   -Los patrones de diseño son conocidos a nivel mundial.
+   -Los patrones pueden ser calificados en propósito y alcance.
+ -Algunos patrones de diseño son:
+   -Singleton.
+   -Patrón estructural.
+   -Adaptador.
+   -Patrones de comportamiento.
+   -Patrones arquitectónicos.
+## Tipos de datos abstractos:
+ -Es un conjunto de objetos junto con un conjunto de operaciones.
+ -Los ADT son abstractos matemáticos.
+ -Cuando decimos tipos de datos, pensamos en:
+   -Enteros.
+   -Reales.
+   -Booleanos.
+ -Cada uno de ellos tiene operaciones asociadas con él.
+ -Pensando en ADT tenemos:
+   -Listas
+   -Colas
+   -Conjuntos 
+   -Gráficos
+ -Al igual que cualquier otro tipo de datos, los ADT también tienen operaciones asociadas:
+   -Agregar
+   -Remover
+   -Contener
